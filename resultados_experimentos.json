@@ -1,0 +1,232 @@
+{
+  "parte_a": {
+    "q_shape": [
+      10,
+      10,
+      10,
+      10,
+      2
+    ],
+    "q_entradas": 20000,
+    "episodios": 3000,
+    "hiperparametros_corregido": {
+      "alpha": 0.1,
+      "gamma": 0.99,
+      "epsilon_init": 1.0,
+      "epsilon_min": 0.01,
+      "eps_decay": 0.9985,
+      "n_bins": 10
+    },
+    "despegue": {
+      "episodio": 500,
+      "epsilon": 0.473,
+      "media_movil": 51.1
+    },
+    "train_ultimos_100": {
+      "roto": 9.39,
+      "corregido": 126.02
+    },
+    "eval_20_episodios": {
+      "roto": {
+        "promedio": 9.5,
+        "minima": 8.0,
+        "maxima": 11.0
+      },
+      "corregido": {
+        "promedio": 143.35,
+        "minima": 95.0,
+        "maxima": 233.0
+      }
+    }
+  },
+  "parte_b": {
+    "observation_space_low": [
+      -1.2,
+      -0.07
+    ],
+    "observation_space_high": [
+      0.6,
+      0.07
+    ],
+    "n_actions": 3,
+    "aleatorio_5_episodios": [
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0,
+      -200.0
+    ],
+    "aleatorio_promedio": -200.0,
+    "n_bins_por_dim": 20,
+    "q_shape": [
+      20,
+      20,
+      3
+    ],
+    "q_entradas": 1200,
+    "episodios": 8000,
+    "hiperparametros": {
+      "alpha_init": 0.2,
+      "alpha_min": 0.05,
+      "gamma": 0.995,
+      "eps_start": 1.0,
+      "eps_end": 0.01,
+      "eps_decay_tipo": "lineal 80% episodios"
+    },
+    "primer_exito_episodio": 3307,
+    "train_ultimos_100": -162.89,
+    "exitos_ultimos_500_pct": 98.6,
+    "eval_20_episodios": {
+      "promedio": -155.75,
+      "minima": -168.0,
+      "maxima": -148.0,
+      "exitos": 20,
+      "tasa_exito_pct": 100.0
+    }
+  },
+  "parte_c": {
+    "estados": 63,
+    "acciones": 4,
+    "q_shape": [
+      21,
+      3,
+      4
+    ],
+    "q_entradas": 252,
+    "horizonte_dias": 30,
+    "gamma": 0.95,
+    "alpha": 0.12,
+    "episodios": 4000,
+    "train_primeros_100": 270.5,
+    "train_ultimos_100": 633.26,
+    "evaluacion_50_episodios": {
+      "aleatoria": {
+        "recompensa_promedio": 259.98,
+        "recompensa_min": -356.0,
+        "recompensa_max": 665.0,
+        "stock_promedio": 9.78,
+        "quiebres_mes_promedio": 11.64
+      },
+      "heuristica_fija": {
+        "recompensa_promedio": 534.78,
+        "recompensa_min": 89.0,
+        "recompensa_max": 877.0,
+        "stock_promedio": 8.4,
+        "quiebres_mes_promedio": 0.02
+      },
+      "q_v1_fallida_en_real": {
+        "recompensa_promedio": 421.74,
+        "recompensa_min": -32.0,
+        "recompensa_max": 785.0,
+        "stock_promedio": 10.29,
+        "quiebres_mes_promedio": 1.44
+      },
+      "q_v2_calibrada": {
+        "recompensa_promedio": 597.86,
+        "recompensa_min": 136.0,
+        "recompensa_max": 943.0,
+        "stock_promedio": 5.41,
+        "quiebres_mes_promedio": 1.74
+      }
+    },
+    "episodio_demo_utilidad_total": 599.0,
+    "episodio_demo_primeros_8_dias": [
+      {
+        "dia": 1,
+        "stock_ini": 12,
+        "regimen": "Media (4-6)",
+        "accion": 2,
+        "pedido": 8,
+        "demanda": 5,
+        "ventas": 5,
+        "quiebre": 0,
+        "stock_fin": 15,
+        "recompensa": -3.0
+      },
+      {
+        "dia": 2,
+        "stock_ini": 15,
+        "regimen": "Media (4-6)",
+        "accion": 0,
+        "pedido": 0,
+        "demanda": 5,
+        "ventas": 5,
+        "quiebre": 0,
+        "stock_fin": 10,
+        "recompensa": 40.0
+      },
+      {
+        "dia": 3,
+        "stock_ini": 10,
+        "regimen": "Alta (7-9)",
+        "accion": 0,
+        "pedido": 0,
+        "demanda": 7,
+        "ventas": 7,
+        "quiebre": 0,
+        "stock_fin": 3,
+        "recompensa": 67.0
+      },
+      {
+        "dia": 4,
+        "stock_ini": 3,
+        "regimen": "Alta (7-9)",
+        "accion": 2,
+        "pedido": 8,
+        "demanda": 7,
+        "ventas": 7,
+        "quiebre": 0,
+        "stock_fin": 4,
+        "recompensa": 28.0
+      },
+      {
+        "dia": 5,
+        "stock_ini": 4,
+        "regimen": "Alta (7-9)",
+        "accion": 2,
+        "pedido": 8,
+        "demanda": 8,
+        "ventas": 8,
+        "quiebre": 0,
+        "stock_fin": 4,
+        "recompensa": 38.0
+      },
+      {
+        "dia": 6,
+        "stock_ini": 4,
+        "regimen": "Media (4-6)",
+        "accion": 1,
+        "pedido": 4,
+        "demanda": 5,
+        "ventas": 5,
+        "quiebre": 0,
+        "stock_fin": 3,
+        "recompensa": 25.0
+      },
+      {
+        "dia": 7,
+        "stock_ini": 3,
+        "regimen": "Media (4-6)",
+        "accion": 3,
+        "pedido": 12,
+        "demanda": 6,
+        "ventas": 6,
+        "quiebre": 0,
+        "stock_fin": 9,
+        "recompensa": -3.0
+      },
+      {
+        "dia": 8,
+        "stock_ini": 9,
+        "regimen": "Media (4-6)",
+        "accion": 0,
+        "pedido": 0,
+        "demanda": 4,
+        "ventas": 4,
+        "quiebre": 0,
+        "stock_fin": 5,
+        "recompensa": 35.0
+      }
+    ]
+  }
+}
