@@ -19,7 +19,7 @@ Solución completa de **Aprendizaje por Refuerzo (Q-Learning tabular)** organiza
 | Agente | Recompensa promedio | Mínima | Máxima | Últimos 100 ep. (train) |
 | :--- | :---: | :---: | :---: | :---: |
 | Agente roto (4 errores) | 9,50 | 8,0 | 11,0 | 9,39 |
-| **Agente corregido** | **143,35** | **95,0** | **233,0** | **126,02** |
+| **Agente corregido** | **275,55** | **127,0** | **459,0** | **238,22** |
 
 ### Parte B — `MountainCar-v0` (`20 × 20 × 3 = 1 200` entradas, 8 000 episodios)
 | Política | Recompensa promedio | Mínima | Máxima | Tasa de éxito |

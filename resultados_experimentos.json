@@ -14,17 +14,17 @@
       "gamma": 0.99,
       "epsilon_init": 1.0,
       "epsilon_min": 0.01,
-      "eps_decay": 0.9985,
+      "eps_decay": 0.9975,
       "n_bins": 10
     },
     "despegue": {
-      "episodio": 500,
-      "epsilon": 0.473,
-      "media_movil": 51.1
+      "episodio": 379,
+      "epsilon": 0.388,
+      "media_movil": 50.06
     },
     "train_ultimos_100": {
       "roto": 9.39,
-      "corregido": 126.02
+      "corregido": 238.22
     },
     "eval_20_episodios": {
       "roto": {
@@ -33,9 +33,9 @@
         "maxima": 11.0
       },
       "corregido": {
-        "promedio": 143.35,
-        "minima": 95.0,
-        "maxima": 233.0
+        "promedio": 275.55,
+        "minima": 127.0,
+        "maxima": 459.0
       }
     }
   },

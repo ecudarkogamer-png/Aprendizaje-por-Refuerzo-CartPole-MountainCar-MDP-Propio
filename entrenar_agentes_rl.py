@@ -107,7 +107,7 @@ def ejecutar_parte_a(seed: int = RANDOM_STATE) -> Dict[str, Any]:
     GAMMA_C = 0.99          # Corrección 1: horizonte largo en retorno G_t
     EPSILON_C = 1.0
     EPS_MIN_C = 0.01
-    EPS_DECAY_C = 0.9985    # Corrección 2: decaimiento exponencial gradual
+    EPS_DECAY_C = 0.9975    # Corrección 2: decaimiento exponencial gradual (cierra ~0.01 en ep. 1840)
     hist_corr: List[float] = []
     hist_eps: List[float] = []
 
@@ -166,7 +166,7 @@ def ejecutar_parte_a(seed: int = RANDOM_STATE) -> Dict[str, Any]:
     ax1.annotate(
         f"Despegue ≈ ep. {ep_despegue}\n(ε ≈ {eps_despegue:.2f})",
         xy=(ep_despegue, mm_corr[idx_despegue]),
-        xytext=(ep_despegue - 780, max(110, mm_corr[idx_despegue] + 65)),
+        xytext=(ep_despegue + 110, 195),
         arrowprops={"arrowstyle": "->", "color": "#059669", "lw": 1.3},
         fontsize=8.8, fontweight="bold", color="#065F46",
         bbox={"boxstyle": "round,pad=0.25", "fc": "#ECFDF5", "ec": "#059669", "lw": 0.9},
@@ -174,7 +174,7 @@ def ejecutar_parte_a(seed: int = RANDOM_STATE) -> Dict[str, Any]:
     ax1.set_xlabel("Episodio de entrenamiento")
     ax1.set_ylabel("Recompensa por episodio (CartPole-v1)")
     ax1.set_title("Parte A: CartPole-v1 — Agente Roto vs. Agente Corregido (media móvil 100 episodios)")
-    ax1.set_ylim(0, max(260, float(mm_corr.max()) * 1.25))
+    ax1.set_ylim(0, max(320, float(mm_corr.max()) * 1.28))
 
     ax2 = ax1.twinx()
     ax2.plot(range(1, 3001), hist_eps, color="#64748B", linestyle=":", lw=1.6, label="Exploración ε (corregido)")
