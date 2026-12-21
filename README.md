@@ -2,6 +2,8 @@
 
 [![Abrir en Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ecudarkogamer-png/Aprendizaje-por-Refuerzo-CartPole-MountainCar-MDP-Propio/blob/main/Tarea_RL_CartPole_MountainCar_Entorno_Propio.ipynb)
 
+- **Video demostrativo (pantalla + cámara en vivo):** [Ver / descargar Video_Demostrativo_Aprendizaje_por_Refuerzo.mp4](https://github.com/ecudarkogamer-png/Aprendizaje-por-Refuerzo-CartPole-MountainCar-MDP-Propio/blob/main/video/Video_Demostrativo_Aprendizaje_por_Refuerzo.mp4)
+
 - **Estudiante:** Olmer Mateo Armijos Coronel (Cód. 7604)
 - **Institución:** Escuela Superior Politécnica de Chimborazo (ESPOCH) · Carrera de Software (7mo Semestre)
 - **Asignatura:** Base de Conocimiento · **Docente:** Ing. Isaac Torres
@@ -39,6 +41,7 @@ Solución completa de **Aprendizaje por Refuerzo (Q-Learning tabular)** organiza
 - `Tarea_RL_CartPole_MountainCar_Entorno_Propio.ipynb`: Notebook autocontenido (Partes A, B y C) compatible con Google Colab y VS Code, ejecutado con `0` errores.
 - `entrenar_agentes_rl.py`: Script reproducible que entrena las tres partes, guarda las 3 figuras (300 DPI) y exporta `resultados_experimentos.json`.
 - `figuras/`: `fig_01_cartpole_roto_vs_corregido.png`, `fig_02_mountaincar_aprendizaje.png`, `fig_03_entorno_propio_inventario.png`.
+- `video/Video_Demostrativo_Aprendizaje_por_Refuerzo.mp4`: Video demostrativo sincronizado con cámara y ejecución en vivo del entorno propio.
 - `requirements.txt`: Dependencias mínimas (`gymnasium`, `numpy`, `pandas`, `matplotlib`).
 
 ## Ejecución rápida
